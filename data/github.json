@@ -1837,12 +1837,12 @@
     "level": 1
    },
    {
-    "count": 1,
+    "count": 4,
     "date": "2026-12-16",
     "level": 1
    }
   ],
-  "total": 526
+  "total": 529
  },
  "languages": {
   "Batchfile": 135,
@@ -1891,7 +1891,7 @@
    "forks": 1,
    "homepage": "flowbench.org",
    "language": "Python",
-   "stars": 2
+   "stars": 3
   },
   "MobMind": {
    "archived": false,
