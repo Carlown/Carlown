@@ -1840,6 +1840,11 @@
     "count": 3,
     "date": "2026-12-23",
     "level": 1
+   },
+   {
+    "count": 0,
+    "date": "2026-12-24",
+    "level": 0
    }
   ],
   "total": 533
@@ -1906,10 +1911,10 @@
    "archived": false,
    "description": "本地监控 B 站指定 UID 的新投稿、留存原片线索与证据，支持人工审核或自动举报的 Windows 桌面工具",
    "fork": false,
-   "forks": 2,
+   "forks": 1,
    "homepage": "",
    "language": "Python",
-   "stars": 7
+   "stars": 8
   },
   "clawd-pet": {
    "archived": false,
