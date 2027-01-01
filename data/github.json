@@ -1845,6 +1845,11 @@
     "count": 2,
     "date": "2026-12-31",
     "level": 1
+   },
+   {
+    "count": 0,
+    "date": "2027-01-01",
+    "level": 0
    }
   ],
   "total": 549
@@ -1893,10 +1898,10 @@
    "archived": false,
    "description": "Legally-authorized network stress testing & performance monitoring tool",
    "fork": false,
-   "forks": 6,
+   "forks": 7,
    "homepage": "flowbench.org",
    "language": "Python",
-   "stars": 77
+   "stars": 93
   },
   "MobMind": {
    "archived": false,
